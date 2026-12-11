@@ -15,7 +15,27 @@ export function CoverageAreas() {
       </h2>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 gap-1 mb-12">
-        {siteConfig.cities.map((city) => (
+        {siteConfig.cities.filter((c) => !c.zona).map((city) => (
+          <Link
+            key={city.slug}
+            href={`/ciudades/${city.slug}`}
+            className="bg-white border border-borde px-5 py-3.5 text-sm font-semibold text-gray-900 rounded-lg flex items-center gap-2 hover:border-rojo hover:shadow-md transition-all"
+          >
+            <span className="w-2 h-2 bg-rojo rounded-full shrink-0" />
+            {city.name}
+          </Link>
+        ))}
+      </div>
+
+      <p className="text-xs font-semibold uppercase tracking-widest text-rojo mb-2.5">
+        Zonas locales
+      </p>
+      <h2 className="font-display text-[32px] sm:text-[44px] lg:text-[52px] text-gray-900 leading-none mb-10">
+        FLETES CERCA DE NUESTRA BASE
+      </h2>
+
+      <div className="grid grid-cols-2 sm:grid-cols-3 gap-1 mb-12">
+        {siteConfig.cities.filter((c) => c.zona).map((city) => (
           <Link
             key={city.slug}
             href={`/ciudades/${city.slug}`}

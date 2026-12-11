@@ -2,6 +2,7 @@ interface CityItem {
   slug: string;
   name: string;
   region: string;
+  zona?: boolean;
   metaTitle?: string;
   intro: string;
   highlight: string;
@@ -172,6 +173,126 @@ export const siteConfig = {
         "En Huixquilucan atendemos comercios, obras y negocios de la zona de Interlomas y alrededores, vecina de Naucalpan. Movemos materiales, mobiliario comercial y mercancía con unidad exclusiva, hacia CDMX y destinos foráneos.",
       highlight: "Comercio y construcción, junto a nuestra base en Naucalpan.",
       metaDescription: "Fletes locales y foráneos en Huixquilucan, Estado de México. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "ciudad-satelite",
+      name: "Ciudad Satélite",
+      region: "Estado de México",
+      zona: true,
+      intro:
+        "Ciudad Satélite está junto a nuestra base en Naucalpan, con acceso por el Periférico y la avenida Manuel Ávila Camacho. Movemos mercancía de comercios y oficinas, equipo, mobiliario de negocio y material de obra con unidad exclusiva, y llegamos en poco tiempo porque salimos desde la zona.",
+      highlight: "Salida desde Naucalpan, a minutos de Satélite.",
+      metaDescription: "Fletes en Ciudad Satélite. Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "lomas-verdes",
+      name: "Lomas Verdes",
+      region: "Estado de México",
+      zona: true,
+      intro:
+        "En Lomas Verdes atendemos comercios, oficinas y obras, con acceso por el Periférico y por la avenida Lomas Verdes. Al estar cerca de nuestra base en Naucalpan, el flete local sale rápido. Coordinamos horarios de entrada y maniobra para zonas con calles angostas o pendientes.",
+      highlight: "Flete local rápido desde nuestra base en Naucalpan.",
+      metaDescription: "Fletes en Lomas Verdes. Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "polanco",
+      name: "Polanco",
+      region: "CDMX",
+      zona: true,
+      intro:
+        "En Polanco movemos carga completa para negocios: mobiliario de oficina, equipo, mercancía de tiendas y restaurantes, y material de obra o remodelación. No hacemos mudanzas ni paquetería. Cada viaje usa una unidad exclusiva, y se coordina el horario de carga y descarga con anticipación.",
+      highlight: "Carga completa para oficinas, comercios y restaurantes.",
+      metaDescription: "Fletes en Polanco. Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "lomas-de-chapultepec",
+      name: "Lomas de Chapultepec",
+      region: "CDMX",
+      zona: true,
+      intro:
+        "En Lomas de Chapultepec atendemos oficinas, comercios y proyectos de remodelación, con acceso por el Periférico y Paseo de la Reforma. Por ser una zona de calles residenciales, recomendamos definir con tiempo el horario y el punto de maniobra para elegir la unidad adecuada.",
+      highlight: "Unidad exclusiva con horario y maniobra coordinados.",
+      metaDescription: "Fletes en Lomas de Chapultepec. Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "alce-blanco-naucalpan",
+      name: "Zona industrial de Naucalpan (Alce Blanco)",
+      region: "Estado de México",
+      zona: true,
+      intro:
+        "La zona industrial de Naucalpan, incluyendo el fraccionamiento Alce Blanco, queda cerca de nuestra base. Atendemos fábricas, bodegas y talleres con carga paletizada, maquinaria ligera y mercancía de distribución, hacia CDMX y destinos foráneos, con salida en el mismo día cuando hay disponibilidad.",
+      highlight: "Zona industrial a pocos minutos de nuestra base.",
+      metaDescription: "Fletes en Zona industrial de Naucalpan (Alce Blanco). Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "vallejo-industrial",
+      name: "Zona industrial Vallejo",
+      region: "CDMX",
+      zona: true,
+      intro:
+        "La zona industrial de Vallejo, entre Azcapotzalco, Gustavo A. Madero y Tlalnepantla, concentra bodegas, fábricas y centros de distribución. Movemos carga paletizada y mercancía de planta a bodega, y hacia destinos foráneos, con unidades de 1 a 30 toneladas según el volumen.",
+      highlight: "Bodegas y fábricas, con salida hacia el Bajío y el norte.",
+      metaDescription: "Fletes en Zona industrial Vallejo. Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "santa-fe",
+      name: "Santa Fe",
+      region: "CDMX",
+      zona: true,
+      intro:
+        "En Santa Fe atendemos oficinas, centros comerciales y obras con carga completa y unidad exclusiva. Es una zona de torres y accesos controlados, por lo que conviene coordinar con anticipación el horario de entrada, el andén o punto de descarga y los requisitos de acceso del edificio.",
+      highlight: "Carga para oficinas y comercios, con acceso coordinado.",
+      metaDescription: "Fletes en Santa Fe. Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "interlomas",
+      name: "Interlomas",
+      region: "Estado de México",
+      zona: true,
+      intro:
+        "En Interlomas, en Huixquilucan, movemos mercancía de comercios, mobiliario de oficina y material de obra con unidad exclusiva. Es una zona con pendientes y calles que cambian de nivel, así que definimos con anticipación la unidad adecuada y el punto de maniobra.",
+      highlight: "Unidad adecuada para zonas con pendientes.",
+      metaDescription: "Fletes en Interlomas. Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "nuevo-polanco",
+      name: "Nuevo Polanco (Granada)",
+      region: "CDMX",
+      zona: true,
+      intro:
+        "En Nuevo Polanco y la zona de Granada atendemos oficinas, comercios y proyectos de obra. Movemos mobiliario de negocio, equipo y mercancía con carga completa y unidad exclusiva, y coordinamos horarios de carga y descarga con la administración del inmueble.",
+      highlight: "Carga y descarga coordinadas con el inmueble.",
+      metaDescription: "Fletes en Nuevo Polanco (Granada). Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "echegaray-naucalpan",
+      name: "Echegaray (Naucalpan)",
+      region: "Estado de México",
+      zona: true,
+      intro:
+        "Echegaray, en Naucalpan, concentra bodegas, comercios y oficinas junto al Periférico, cerca de nuestra base. Movemos carga paletizada, mercancía de distribución y equipo con unidad exclusiva, con salida rápida hacia CDMX y destinos foráneos.",
+      highlight: "Bodegas y comercios a minutos de nuestra base.",
+      metaDescription: "Fletes en Echegaray (Naucalpan). Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "azcapotzalco",
+      name: "Azcapotzalco",
+      region: "CDMX",
+      zona: true,
+      intro:
+        "En Azcapotzalco atendemos bodegas, talleres y comercios con carga completa y unidad exclusiva. Movemos carga paletizada, material y mercancía de distribución dentro de CDMX y hacia el Estado de México y destinos foráneos, con salida el mismo día cuando hay disponibilidad.",
+      highlight: "Carga de bodega y taller con salida el mismo día.",
+      metaDescription: "Fletes en Azcapotzalco. Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
+    },
+    {
+      slug: "tecamachalco",
+      name: "Tecamachalco",
+      region: "Estado de México",
+      zona: true,
+      intro:
+        "En Tecamachalco, entre Naucalpan y Huixquilucan, atendemos comercios, oficinas y proyectos de remodelación con acceso por el Periférico. Por ser una zona de calles residenciales, coordinamos horario y punto de maniobra para elegir la unidad correcta.",
+      highlight: "Cerca de Naucalpan, con maniobra coordinada.",
+      metaDescription: "Fletes en Tecamachalco. Carga completa con unidad exclusiva, sin paquetería ni mudanzas. Cotiza al 55 6185 7646, servicio 24 horas, 1 a 30 toneladas.",
     },
   ] as CityItem[],
   routes: [

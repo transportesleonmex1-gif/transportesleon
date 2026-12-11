@@ -66,7 +66,7 @@ export function Footer() {
         <div>
           <div className="text-white font-semibold mb-3 text-[13px]">Ciudades</div>
           <ul className="space-y-2">
-            {siteConfig.cities.map((city) => (
+            {siteConfig.cities.filter((c) => !c.zona).map((city) => (
               <li key={city.slug}>
                 <Link href={`/ciudades/${city.slug}`} className="hover:text-white transition-colors">
                   {city.name}
